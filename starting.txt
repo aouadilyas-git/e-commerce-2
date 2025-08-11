@@ -1,0 +1,20 @@
+# Start back-end:
+#If you installed Medusa using Docker, you can start everything (including Admin) with:
+
+npm run docker:up
+Once started, the Admin dashboard will be available at the same URL (http://localhost:9000/app) Start with Docker.
+
+admin@example.com, 123456x
+
+
+# test responce of backend locakhost
+curl -X GET http://localhost:9000/store/products \
+  -H "x-publishable-api-key: pk_6befe3ae21a83d960eed799a92a38f304499493e175cc847ed91d6ec124ac8e6"
+
+
+# Codespace
+curl -X GET https://shiny-space-cod-qp6p4jxqpvgf9j5q-9000.app.github.dev/store/products \
+  -H "x-publishable-api-key: pk_6befe3ae21a83d960eed799a92a38f304499493e175cc847ed91d6ec124ac8e6"
+
+# alias
+alias get-products='curl -X GET "https://shiny-space-cod-qp6p4jxqpvgf9j5q-9000.app.github.dev/store/products" -H "x-publishable-api-key: pk_6befe3ae21a83d960eed799a92a38f304499493e175cc847ed91d6ec124ac8e6"'
